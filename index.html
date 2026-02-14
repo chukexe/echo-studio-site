@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EchoStudio — Forge your voice</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <!-- Inline SVG logo -->
+      <svg id="logo" width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" x2="1">
+            <stop offset="0" stop-color="#06B6D4"/>
+            <stop offset="1" stop-color="#7C3AED"/>
+          </linearGradient>
+        </defs>
+        <circle cx="24" cy="24" r="22" fill="#0F172A"/>
+        <path d="M14 24c0-5 4-9 9-9" stroke="url(#g)" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+        <path d="M18 24c0-3 2.5-6 6-6" stroke="#06B6D4" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="30" cy="24" r="2.6" fill="#fff"/>
+      </svg>
+      <div class="brand-text">
+        <h1>EchoStudio</h1>
+        <p class="tag">Forge your voice</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#demo">Demo</a>
+      <a href="#clone">Clone</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="hero-inner">
+      <h2>Natural text‑to‑speech and consented voice cloning</h2>
+      <p>Create studio‑grade audio, or clone your voice with explicit consent and safety checks.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#demo">Try Demo</a>
+        <a class="btn" href="#clone">Request Clone</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="card">
+        <h3>Live Demo</h3>
+        <label for="demo-text">Enter text to speak</label>
+        <textarea id="demo-text" rows="4">Hello from EchoStudio — this is a demo of browser TTS.</textarea>
+        <div class="controls">
+          <select id="voice-select"></select>
+          <button id="speak-btn" class="btn primary">Speak</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section id="features" class="features">
+    <h3>Features</h3>
+    <div class="grid">
+      <div class="feature">
+        <h4>Studio TTS</h4>
+        <p>High‑quality voices for narration, podcasts, and accessibility.</p>
+      </div>
+      <div class="feature">
+        <h4>Consented Cloning</h4>
+        <p>Clone only with explicit consent and admin review for safety.</p>
+      </div>
+      <div class="feature">
+        <h4>Developer Friendly</h4>
+        <p>Simple API, SDKs, and a developer portal to get started fast.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="clone" class="clone">
+    <h3>Request a Voice Clone</h3>
+    <p class="small">This is a mock request form for testing the concept. No audio is uploaded to any server.</p>
+    <form id="clone-form">
+      <label>Email</label>
+      <input id="email" type="email" placeholder="you@example.com" required />
+      <label>Consent Text</label>
+      <textarea id="consent" rows="3" placeholder="I confirm I own this voice and consent to cloning." required></textarea>
+      <label>Upload Sample (local only)</label>
+      <input id="sample" type="file" accept="audio/*" />
+      <div class="controls">
+        <button type="submit" class="btn primary">Create Mock Request</button>
+      </div>
+    </form>
+    <div id="clone-result" class="result" aria-live="polite"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> EchoStudio — Forge your voice</div>
+    <div class="links"><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
